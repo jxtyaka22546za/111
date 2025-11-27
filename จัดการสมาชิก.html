@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จัดการสมาชิก - ระบบเจ้าหน้าที่</title>
+    <link rel="stylesheet" href="all css/จัดการสมาชิก.css">
+</head>
+
+<body>
+    <button class="hamburger-toggle" onclick="toggleSidebar()">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+    <div class="app-container">
+        <nav class="sidebar">
+            <h2>ระบบเจ้าหน้าที่</h2>
+
+            <ul class="nav-menu">
+                <li><a href="officer.html"><span class="icon">🏠</span>แดชบอร์ด</a></li>
+                <li><a href="จัดการขยะ.html"><span class="icon">🗑️</span>จัดการขยะ</a></li>
+                <li><a href="จัดการบริจาคสิ่งขอ.html"><span class="icon">🎁</span>จัดการสิ่งของบริจาค</a></li>
+                <li><a href="จัดการข้อร้องเรียน.html"><span class="icon">📄</span>จัดการข้อร้องเรียน</a></li>
+                <li><a href="จัดการสมาชิก.html"><span class="icon">👥</span>จัดการสมาชิก</a></li>
+            </ul>
+
+            <div class="logout-section">
+                <hr>
+                <button class="logout-btn"><a href="index.html">ออกจากระบบ</button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <h1>จัดการสมาชิก</h1>
+
+            <div class="list-container">
+                <h2>รายชื่อสมาชิก</h2>
+
+                <li class="member-item">
+                    <div class="user-info">
+
+                    </div>
+                    <a href="#" class="action-link"></a>
+                </li>
+
+                </ul>
+            </div>
+
+        </main>
+    </div>
+    <script src="all js/officer.js"></script>
+</body>
+
+</html>
